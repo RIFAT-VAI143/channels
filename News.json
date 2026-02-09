@@ -1,0 +1,50 @@
+{
+  "category": "News",
+  "items": [
+    {
+      "name": "Jamuna TV",
+      "type": "youtube_live",
+      "channel_id": "UCN6sm8iHiPd0cnoUardDAnw"
+    },
+    {
+      "name": "SOMOY TV",
+      "type": "youtube_live",
+      "channel_id": "UCNUFterLJ9vpFZZ0try7sLA"
+    },
+    {
+      "name": "Ekattor TV",
+      "type": "youtube_live",
+      "channel_id": "UCtqvtAVmad5zywaziN6CbfA"
+    },
+    {
+      "name": "ATN Bangla News",
+      "type": "youtube_live",
+      "channel_id": "UCbgcYEdMsuypG2NJ-znBp3w"
+    },
+    {
+      "name": "ATN News Official",
+      "type": "youtube_live",
+      "channel_id": "UCsmpE0uo18-061AmP1Pz2Vw"
+    },
+    {
+      "name": "RTV News",
+      "type": "youtube_live",
+      "channel_id": "UCgIYBw_GQSbXMWlwZp85Jcw"
+    },
+    {
+      "name": "Channel 24",
+      "type": "youtube_live",
+      "channel_id": "UCHLqIOMPk20w-6cFgkA90jw"
+    },
+    {
+      "name": "The Independent",
+      "type": "youtube_live",
+      "channel_id": "UCshwRhftzkiov5wKR7M_LsQ"
+    },
+    {
+      "name": "Daily Sun Bangla",
+      "type": "youtube_live",
+      "channel_id": "UCBoKYPIjkXcLhvHmHOJuPyQ"
+    }
+  ]
+}
