@@ -1,0 +1,35 @@
+{
+  "category": "Sports",
+  "items": [
+    {
+      "name": "T Sports",
+      "type": "youtube_live",
+      "channel_id": "UC2t9imwIR7xlDfma3CmRKJQ"
+    },
+    {
+      "name": "NEXT SPORTS CHANNEL",
+      "type": "youtube_live",
+      "channel_id": "UCC-U6UN7bWede7KBwFyndNw"
+    },
+    {
+      "name": "Star Sports",
+      "type": "youtube_live",
+      "channel_id": "UCmqfX0S3x0I3uwLkPdpX03w"
+    },
+    {
+      "name": "Sky Sports Premier League",
+      "type": "youtube_live",
+      "channel_id": "UCNAf1k0yIjyGu3k9BwAg3lg"
+    },
+    {
+      "name": "NBA",
+      "type": "youtube_live",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ"
+    },
+    {
+      "name": "WWE Vault",
+      "type": "youtube_live",
+      "channel_id": "UCNSnSemXKDc9UEZ7m31wY9Q"
+    }
+  ]
+}
